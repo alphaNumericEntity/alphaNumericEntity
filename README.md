@@ -1,6 +1,6 @@
 <!-- profile:start -->
 <p align="center">
-<a href="https://github.com/search?q=is%3Apr%20author%3AalphaNumericEntity%20-user%3AalphaNumericEntity&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/hero.svg"><img src="assets/light/hero.svg" width="100%" alt="alphaNumericEntity. 9 pull requests merged into 6 projects, 12 open."></picture></a>
+<a href="https://github.com/search?q=is%3Apr%20author%3AalphaNumericEntity%20-user%3AalphaNumericEntity&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/hero.svg"><img src="assets/light/hero.svg" width="100%" alt="alphaNumericEntity. 9 pull requests merged into 6 projects, 14 open."></picture></a>
 <a href="https://github.com/alphaNumericEntity?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects.svg"><img src="assets/light/projects.svg" width="100%" alt="My projects: PDFAirlock, pdf-redaction-check and no-phone-home"></picture></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/contributions-title.svg"><img src="assets/light/contributions-title.svg" width="100%" alt="Pull requests to other people's projects"></picture>
 <a href="https://github.com/mdn/content/pull/46706"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/prs/mdn-content-46706.svg"><img src="assets/light/prs/mdn-content-46706.svg" width="100%" alt="mdn/content: Remove the PushSubscription.subscriptionId page (Merged)"></picture></a>
