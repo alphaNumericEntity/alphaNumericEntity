@@ -1,5 +1,6 @@
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/dark/contributions-title.svg"><img src="../assets/light/contributions-title.svg" width="100%" alt="Pull requests to other people's projects"></picture>
+<a href="https://github.com/radashi-org/radashi/pull/518"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/dark/prs/radashi-org-radashi-518.svg"><img src="../assets/light/prs/radashi-org-radashi-518.svg" width="100%" alt="radashi-org/radashi: fix(retry,defer): stop treating falsy errors as success (Open)"></picture></a>
 <a href="https://github.com/omichelsen/compare-versions/pull/90"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/dark/prs/omichelsen-compare-versions-90.svg"><img src="../assets/light/prs/omichelsen-compare-versions-90.svg" width="100%" alt="omichelsen/compare-versions: fix: compare x and X in pre-release identifiers lexically (Open)"></picture></a>
 <a href="https://github.com/cantoo-scribe/pdf-lib/pull/182"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/dark/prs/cantoo-scribe-pdf-lib-182.svg"><img src="../assets/light/prs/cantoo-scribe-pdf-lib-182.svg" width="100%" alt="cantoo-scribe/pdf-lib: Measure standard font text without kerning, as drawText draws it (Open)"></picture></a>
 </p>
