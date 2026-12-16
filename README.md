@@ -1,6 +1,6 @@
 <!-- profile:start -->
 <p align="center">
-<a href="https://github.com/search?q=is%3Apr%20author%3AalphaNumericEntity%20-user%3AalphaNumericEntity&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/hero.svg"><img src="assets/light/hero.svg" width="100%" alt="alphaNumericEntity. 27 pull requests merged into 14 projects, 13 open."></picture></a>
+<a href="https://github.com/search?q=is%3Apr%20author%3AalphaNumericEntity%20-user%3AalphaNumericEntity&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/hero.svg"><img src="assets/light/hero.svg" width="100%" alt="alphaNumericEntity. 27 pull requests merged into 14 projects, 14 open."></picture></a>
 <a href="https://github.com/alphaNumericEntity?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects.svg"><img src="assets/light/projects.svg" width="100%" alt="My projects: PDFAirlock, pdf-redaction-check and no-phone-home"></picture></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/contributions-title.svg"><img src="assets/light/contributions-title.svg" width="100%" alt="Pull requests to other people's projects"></picture>
 <a href="https://github.com/likec4/likec4/pull/3701"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/prs/likec4-likec4-3701.svg"><img src="assets/light/prs/likec4-likec4-3701.svg" width="100%" alt="likec4/likec4: feat(skills): add Java support to code-to-likec4 (Merged)"></picture></a>
