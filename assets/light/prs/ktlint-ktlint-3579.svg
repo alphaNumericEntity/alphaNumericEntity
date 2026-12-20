@@ -2,7 +2,7 @@
 <rect x="0.5" y="0.5" width="859" height="61" rx="12" fill="#ffffff" stroke="#d0d7de"/>
 
 <text x="24" y="27" font-size="13" font-weight="600" fill="#1f2328">ktlint/ktlint<tspan font-weight="400" fill="#59636e">  ★ 6.8k</tspan></text>
-<text x="24" y="45" font-size="12.5" fill="#59636e">Indent a wrapped single-token named argument value in `ktlint_official` and `android_studio`</text>
-<rect x="790" y="20" width="46" height="22" rx="11" fill="none" stroke="#1a7f37"/>
-<text x="813" y="35" font-size="12" font-weight="600" fill="#1a7f37" text-anchor="middle">Open</text>
+<text x="24" y="45" font-size="12.5" fill="#59636e">Fix wrapping named argument value in `ktlint_official` and `android_studio`</text>
+<rect x="776" y="20" width="60" height="22" rx="11" fill="none" stroke="#8250df"/>
+<text x="806" y="35" font-size="12" font-weight="600" fill="#8250df" text-anchor="middle">Merged</text>
 </svg>
